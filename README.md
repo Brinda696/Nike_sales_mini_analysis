@@ -1,2 +1,3 @@
 # Nike_sales_mini_analysis
-This is a mini analysis on the nike sales data and includes data cleaning.
+Data cleaning, profit distribution, correlation are analysed on this uncleaned nike sales data
+
